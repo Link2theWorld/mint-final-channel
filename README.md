@@ -96,3 +96,9 @@ other third-party components retain their own licenses; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Made by [MINT RYU](https://mintryu.com/) · me@mintryu.com
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/mint-final-channel/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/mint-final-channel/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
